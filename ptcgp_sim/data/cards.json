@@ -1,0 +1,578 @@
+{
+  "pokemon": [
+    {
+      "id": "charmander-01",
+      "name": "Charmander",
+      "hp": 60,
+      "energy_type": "fire",
+      "attacks": [
+        {"name": "Ember", "damage": 30, "energy_cost": {"fire": 1}}
+      ],
+      "weakness": "water",
+      "retreat_cost": 1,
+      "stage": "BASIC"
+    },
+    {
+      "id": "charmeleon-01",
+      "name": "Charmeleon",
+      "hp": 90,
+      "energy_type": "fire",
+      "attacks": [
+        {"name": "Slash", "damage": 30, "energy_cost": {"colorless": 1}},
+        {"name": "Fire Claws", "damage": 60, "energy_cost": {"fire": 2}}
+      ],
+      "weakness": "water",
+      "retreat_cost": 2,
+      "stage": "STAGE_1",
+      "evolves_from": "Charmander"
+    },
+    {
+      "id": "charizard-01",
+      "name": "Charizard",
+      "hp": 150,
+      "energy_type": "fire",
+      "attacks": [
+        {"name": "Fire Spin", "damage": 150, "energy_cost": {"fire": 4}}
+      ],
+      "weakness": "water",
+      "retreat_cost": 3,
+      "stage": "STAGE_2",
+      "evolves_from": "Charmeleon"
+    },
+    {
+      "id": "vulpix-01",
+      "name": "Vulpix",
+      "hp": 50,
+      "energy_type": "fire",
+      "attacks": [
+        {"name": "Flare", "damage": 20, "energy_cost": {"fire": 1}}
+      ],
+      "weakness": "water",
+      "retreat_cost": 1,
+      "stage": "BASIC"
+    },
+    {
+      "id": "ninetales-01",
+      "name": "Ninetales",
+      "hp": 90,
+      "energy_type": "fire",
+      "attacks": [
+        {"name": "Fire Blast", "damage": 70, "energy_cost": {"fire": 2, "colorless": 1}}
+      ],
+      "weakness": "water",
+      "retreat_cost": 1,
+      "stage": "STAGE_1",
+      "evolves_from": "Vulpix"
+    },
+    {
+      "id": "growlithe-01",
+      "name": "Growlithe",
+      "hp": 70,
+      "energy_type": "fire",
+      "attacks": [
+        {"name": "Bite", "damage": 30, "energy_cost": {"fire": 1}}
+      ],
+      "weakness": "water",
+      "retreat_cost": 2,
+      "stage": "BASIC"
+    },
+    {
+      "id": "arcanine-01",
+      "name": "Arcanine",
+      "hp": 120,
+      "energy_type": "fire",
+      "attacks": [
+        {"name": "Flamethrower", "damage": 90, "energy_cost": {"fire": 2, "colorless": 1}}
+      ],
+      "weakness": "water",
+      "retreat_cost": 2,
+      "stage": "STAGE_1",
+      "evolves_from": "Growlithe"
+    },
+    {
+      "id": "squirtle-01",
+      "name": "Squirtle",
+      "hp": 60,
+      "energy_type": "water",
+      "attacks": [
+        {"name": "Water Gun", "damage": 20, "energy_cost": {"water": 1}}
+      ],
+      "weakness": "electric",
+      "retreat_cost": 1,
+      "stage": "BASIC"
+    },
+    {
+      "id": "wartortle-01",
+      "name": "Wartortle",
+      "hp": 80,
+      "energy_type": "water",
+      "attacks": [
+        {"name": "Aqua Tail", "damage": 40, "energy_cost": {"water": 1, "colorless": 1}}
+      ],
+      "weakness": "electric",
+      "retreat_cost": 2,
+      "stage": "STAGE_1",
+      "evolves_from": "Squirtle"
+    },
+    {
+      "id": "blastoise-01",
+      "name": "Blastoise",
+      "hp": 150,
+      "energy_type": "water",
+      "attacks": [
+        {"name": "Hydro Pump", "damage": 100, "energy_cost": {"water": 3, "colorless": 1}}
+      ],
+      "weakness": "electric",
+      "retreat_cost": 3,
+      "stage": "STAGE_2",
+      "evolves_from": "Wartortle"
+    },
+    {
+      "id": "psyduck-01",
+      "name": "Psyduck",
+      "hp": 60,
+      "energy_type": "water",
+      "attacks": [
+        {"name": "Scratch", "damage": 20, "energy_cost": {"water": 1}}
+      ],
+      "weakness": "electric",
+      "retreat_cost": 1,
+      "stage": "BASIC"
+    },
+    {
+      "id": "golduck-01",
+      "name": "Golduck",
+      "hp": 90,
+      "energy_type": "water",
+      "attacks": [
+        {"name": "Aqua Slash", "damage": 60, "energy_cost": {"water": 2}}
+      ],
+      "weakness": "electric",
+      "retreat_cost": 1,
+      "stage": "STAGE_1",
+      "evolves_from": "Psyduck"
+    },
+    {
+      "id": "magikarp-01",
+      "name": "Magikarp",
+      "hp": 30,
+      "energy_type": "water",
+      "attacks": [
+        {"name": "Splash", "damage": 10, "energy_cost": {"colorless": 1}}
+      ],
+      "weakness": "electric",
+      "retreat_cost": 1,
+      "stage": "BASIC"
+    },
+    {
+      "id": "gyarados-01",
+      "name": "Gyarados",
+      "hp": 140,
+      "energy_type": "water",
+      "attacks": [
+        {"name": "Hyper Beam", "damage": 100, "energy_cost": {"water": 3}}
+      ],
+      "weakness": "electric",
+      "retreat_cost": 3,
+      "stage": "STAGE_1",
+      "evolves_from": "Magikarp"
+    },
+    {
+      "id": "bulbasaur-01",
+      "name": "Bulbasaur",
+      "hp": 70,
+      "energy_type": "grass",
+      "attacks": [
+        {"name": "Vine Whip", "damage": 30, "energy_cost": {"grass": 1}}
+      ],
+      "weakness": "fire",
+      "retreat_cost": 1,
+      "stage": "BASIC"
+    },
+    {
+      "id": "ivysaur-01",
+      "name": "Ivysaur",
+      "hp": 90,
+      "energy_type": "grass",
+      "attacks": [
+        {"name": "Razor Leaf", "damage": 50, "energy_cost": {"grass": 2}}
+      ],
+      "weakness": "fire",
+      "retreat_cost": 2,
+      "stage": "STAGE_1",
+      "evolves_from": "Bulbasaur"
+    },
+    {
+      "id": "venusaur-01",
+      "name": "Venusaur",
+      "hp": 160,
+      "energy_type": "grass",
+      "attacks": [
+        {"name": "Solar Beam", "damage": 90, "energy_cost": {"grass": 2, "colorless": 2}}
+      ],
+      "weakness": "fire",
+      "retreat_cost": 3,
+      "stage": "STAGE_2",
+      "evolves_from": "Ivysaur"
+    },
+    {
+      "id": "oddish-01",
+      "name": "Oddish",
+      "hp": 50,
+      "energy_type": "grass",
+      "attacks": [
+        {"name": "Ram", "damage": 20, "energy_cost": {"grass": 1}}
+      ],
+      "weakness": "fire",
+      "retreat_cost": 1,
+      "stage": "BASIC"
+    },
+    {
+      "id": "gloom-01",
+      "name": "Gloom",
+      "hp": 70,
+      "energy_type": "grass",
+      "attacks": [
+        {"name": "Acid", "damage": 40, "energy_cost": {"grass": 2}}
+      ],
+      "weakness": "fire",
+      "retreat_cost": 2,
+      "stage": "STAGE_1",
+      "evolves_from": "Oddish"
+    },
+    {
+      "id": "vileplume-01",
+      "name": "Vileplume",
+      "hp": 120,
+      "energy_type": "grass",
+      "attacks": [
+        {"name": "Petal Dance", "damage": 80, "energy_cost": {"grass": 3}}
+      ],
+      "weakness": "fire",
+      "retreat_cost": 2,
+      "stage": "STAGE_2",
+      "evolves_from": "Gloom"
+    },
+    {
+      "id": "pikachu-01",
+      "name": "Pikachu",
+      "hp": 60,
+      "energy_type": "electric",
+      "attacks": [
+        {"name": "Thunder Shock", "damage": 20, "energy_cost": {"electric": 1}},
+        {"name": "Electro Ball", "damage": 50, "energy_cost": {"electric": 2}}
+      ],
+      "weakness": "fighting",
+      "retreat_cost": 1,
+      "stage": "BASIC"
+    },
+    {
+      "id": "raichu-01",
+      "name": "Raichu",
+      "hp": 100,
+      "energy_type": "electric",
+      "attacks": [
+        {"name": "Thunderbolt", "damage": 100, "energy_cost": {"electric": 3}}
+      ],
+      "weakness": "fighting",
+      "retreat_cost": 1,
+      "stage": "STAGE_1",
+      "evolves_from": "Pikachu"
+    },
+    {
+      "id": "voltorb-01",
+      "name": "Voltorb",
+      "hp": 50,
+      "energy_type": "electric",
+      "attacks": [
+        {"name": "Spark", "damage": 20, "energy_cost": {"electric": 1}}
+      ],
+      "weakness": "fighting",
+      "retreat_cost": 1,
+      "stage": "BASIC"
+    },
+    {
+      "id": "electrode-01",
+      "name": "Electrode",
+      "hp": 80,
+      "energy_type": "electric",
+      "attacks": [
+        {"name": "Swift", "damage": 40, "energy_cost": {"electric": 2}}
+      ],
+      "weakness": "fighting",
+      "retreat_cost": 1,
+      "stage": "STAGE_1",
+      "evolves_from": "Voltorb"
+    },
+    {
+      "id": "magnemite-01",
+      "name": "Magnemite",
+      "hp": 50,
+      "energy_type": "electric",
+      "attacks": [
+        {"name": "Thunder Wave", "damage": 20, "energy_cost": {"electric": 1}}
+      ],
+      "weakness": "fighting",
+      "retreat_cost": 1,
+      "stage": "BASIC"
+    },
+    {
+      "id": "magneton-01",
+      "name": "Magneton",
+      "hp": 80,
+      "energy_type": "electric",
+      "attacks": [
+        {"name": "Tri Attack", "damage": 50, "energy_cost": {"electric": 2}}
+      ],
+      "weakness": "fighting",
+      "retreat_cost": 2,
+      "stage": "STAGE_1",
+      "evolves_from": "Magnemite"
+    },
+    {
+      "id": "mewtwo-ex-01",
+      "name": "Mewtwo ex",
+      "hp": 150,
+      "energy_type": "psychic",
+      "attacks": [
+        {"name": "Psychic", "damage": 50, "energy_cost": {"psychic": 1, "colorless": 1}},
+        {"name": "Psydrive", "damage": 150, "energy_cost": {"psychic": 2, "colorless": 2}}
+      ],
+      "weakness": "dark",
+      "retreat_cost": 2,
+      "stage": "BASIC",
+      "is_ex": true
+    },
+    {
+      "id": "abra-01",
+      "name": "Abra",
+      "hp": 40,
+      "energy_type": "psychic",
+      "attacks": [
+        {"name": "Psyshock", "damage": 20, "energy_cost": {"psychic": 1}}
+      ],
+      "weakness": "dark",
+      "retreat_cost": 1,
+      "stage": "BASIC"
+    },
+    {
+      "id": "kadabra-01",
+      "name": "Kadabra",
+      "hp": 70,
+      "energy_type": "psychic",
+      "attacks": [
+        {"name": "Psybeam", "damage": 40, "energy_cost": {"psychic": 2}}
+      ],
+      "weakness": "dark",
+      "retreat_cost": 1,
+      "stage": "STAGE_1",
+      "evolves_from": "Abra"
+    },
+    {
+      "id": "alakazam-01",
+      "name": "Alakazam",
+      "hp": 110,
+      "energy_type": "psychic",
+      "attacks": [
+        {"name": "Mind Blast", "damage": 80, "energy_cost": {"psychic": 3}}
+      ],
+      "weakness": "dark",
+      "retreat_cost": 1,
+      "stage": "STAGE_2",
+      "evolves_from": "Kadabra"
+    },
+    {
+      "id": "gastly-01",
+      "name": "Gastly",
+      "hp": 50,
+      "energy_type": "psychic",
+      "attacks": [
+        {"name": "Lick", "damage": 20, "energy_cost": {"psychic": 1}}
+      ],
+      "weakness": "dark",
+      "retreat_cost": 1,
+      "stage": "BASIC"
+    },
+    {
+      "id": "haunter-01",
+      "name": "Haunter",
+      "hp": 70,
+      "energy_type": "psychic",
+      "attacks": [
+        {"name": "Shadow Punch", "damage": 40, "energy_cost": {"psychic": 2}}
+      ],
+      "weakness": "dark",
+      "retreat_cost": 1,
+      "stage": "STAGE_1",
+      "evolves_from": "Gastly"
+    },
+    {
+      "id": "gengar-01",
+      "name": "Gengar",
+      "hp": 100,
+      "energy_type": "psychic",
+      "attacks": [
+        {"name": "Shadow Ball", "damage": 70, "energy_cost": {"psychic": 2, "colorless": 1}}
+      ],
+      "weakness": "dark",
+      "retreat_cost": 1,
+      "stage": "STAGE_2",
+      "evolves_from": "Haunter"
+    },
+    {
+      "id": "geodude-01",
+      "name": "Geodude",
+      "hp": 70,
+      "energy_type": "fighting",
+      "attacks": [
+        {"name": "Rock Throw", "damage": 30, "energy_cost": {"fighting": 1}}
+      ],
+      "weakness": "grass",
+      "retreat_cost": 2,
+      "stage": "BASIC"
+    },
+    {
+      "id": "graveler-01",
+      "name": "Graveler",
+      "hp": 100,
+      "energy_type": "fighting",
+      "attacks": [
+        {"name": "Rollout", "damage": 50, "energy_cost": {"fighting": 2}}
+      ],
+      "weakness": "grass",
+      "retreat_cost": 3,
+      "stage": "STAGE_1",
+      "evolves_from": "Geodude"
+    },
+    {
+      "id": "golem-01",
+      "name": "Golem",
+      "hp": 140,
+      "energy_type": "fighting",
+      "attacks": [
+        {"name": "Earthquake", "damage": 100, "energy_cost": {"fighting": 3}}
+      ],
+      "weakness": "grass",
+      "retreat_cost": 4,
+      "stage": "STAGE_2",
+      "evolves_from": "Graveler"
+    },
+    {
+      "id": "machop-01",
+      "name": "Machop",
+      "hp": 60,
+      "energy_type": "fighting",
+      "attacks": [
+        {"name": "Low Kick", "damage": 20, "energy_cost": {"fighting": 1}}
+      ],
+      "weakness": "psychic",
+      "retreat_cost": 2,
+      "stage": "BASIC"
+    },
+    {
+      "id": "machoke-01",
+      "name": "Machoke",
+      "hp": 90,
+      "energy_type": "fighting",
+      "attacks": [
+        {"name": "Karate Chop", "damage": 50, "energy_cost": {"fighting": 2}}
+      ],
+      "weakness": "psychic",
+      "retreat_cost": 2,
+      "stage": "STAGE_1",
+      "evolves_from": "Machop"
+    },
+    {
+      "id": "machamp-01",
+      "name": "Machamp",
+      "hp": 130,
+      "energy_type": "fighting",
+      "attacks": [
+        {"name": "Cross Chop", "damage": 80, "energy_cost": {"fighting": 2, "colorless": 1}}
+      ],
+      "weakness": "psychic",
+      "retreat_cost": 3,
+      "stage": "STAGE_2",
+      "evolves_from": "Machoke"
+    },
+    {
+      "id": "eevee-01",
+      "name": "Eevee",
+      "hp": 50,
+      "energy_type": "colorless",
+      "attacks": [
+        {"name": "Tackle", "damage": 20, "energy_cost": {"colorless": 1}}
+      ],
+      "weakness": "fighting",
+      "retreat_cost": 1,
+      "stage": "BASIC"
+    },
+    {
+      "id": "snorlax-01",
+      "name": "Snorlax",
+      "hp": 130,
+      "energy_type": "colorless",
+      "attacks": [
+        {"name": "Rollout", "damage": 30, "energy_cost": {"colorless": 1}},
+        {"name": "Heavy Impact", "damage": 100, "energy_cost": {"colorless": 4}}
+      ],
+      "weakness": "fighting",
+      "retreat_cost": 4,
+      "stage": "BASIC"
+    }
+  ],
+  "trainers": [
+    {
+      "id": "professor-research-01",
+      "name": "Professor's Research",
+      "effect": "Draw 2 cards from your deck."
+    },
+    {
+      "id": "pokeball-01",
+      "name": "Poke Ball",
+      "effect": "Look at the top card of your deck. If it's a Pokemon, add it to your hand."
+    },
+    {
+      "id": "sabrina-01",
+      "name": "Sabrina",
+      "effect": "Switch your opponent's Active Pokemon with one of their Benched Pokemon."
+    },
+    {
+      "id": "giovanni-01",
+      "name": "Giovanni",
+      "effect": "During this turn, attacks do 10 more damage."
+    },
+    {
+      "id": "erika-01",
+      "name": "Erika",
+      "effect": "Heal 50 damage from one of your Grass Pokemon."
+    }
+  ],
+  "items": [
+    {
+      "id": "potion-01",
+      "name": "Potion",
+      "effect": "Heal 20 damage from one of your Pokemon."
+    },
+    {
+      "id": "x-speed-01",
+      "name": "X Speed",
+      "effect": "During this turn, your Active Pokemon has no Retreat Cost."
+    },
+    {
+      "id": "poke-ball-item-01",
+      "name": "Poke Ball",
+      "effect": "Flip a coin. If heads, search your deck for a Basic Pokemon and put it on your Bench."
+    },
+    {
+      "id": "red-card-01",
+      "name": "Red Card",
+      "effect": "Your opponent shuffles their hand into their deck and draws 3 cards."
+    },
+    {
+      "id": "hand-scope-01",
+      "name": "Hand Scope",
+      "effect": "Look at your opponent's hand."
+    }
+  ]
+}
